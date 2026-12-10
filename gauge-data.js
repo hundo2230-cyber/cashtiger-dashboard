@@ -2,7 +2,7 @@
    원천 = synexus/data/macro.db (FRED 수집본). 숫자를 손으로 적으면 조용히 낡는다.
    ⭐바늘 위치(pos)도 여기서 계산한다 — 화면이 위치를 발명하지 못하게. */
 const GAUGE = {
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "gauges": [
   {
    "key": "spread",
@@ -12,14 +12,14 @@ const GAUGE = {
    "compare": "0 과 비교합니다. 0 아래로 내려가면 '역전' 이라 부릅니다.",
    "source": "FRED T10Y2Y",
    "marksAbsentReason": "",
-   "value": 0.18,
-   "asOf": "2026-12-08",
-   "pct": 23.8,
+   "value": 0.14,
+   "asOf": "2026-12-09",
+   "pct": 21.5,
    "axisLo": -0.89,
    "axisHi": 2.64,
-   "pos": 0.3031,
+   "pos": 0.2918,
    "clamped": false,
-   "sampleN": 12626,
+   "sampleN": 12627,
    "sampleFrom": "1976-06-01",
    "marks": [
     {
@@ -111,14 +111,14 @@ const GAUGE = {
    "compare": "자기 과거 기록과 비교합니다. 0 아래면 값이 내려가는 중입니다.",
    "source": "FRED CPIAUCSL · 전년 대비",
    "marksAbsentReason": "공표된 2% 물가 목표는 '개인소비지출 물가지수' 에 대한 것이고, 이 계기는 소비자물가지수를 그립니다. 다른 지표의 목표선을 여기 그으면 틀린 선이 됩니다.",
-   "value": 3.72,
-   "asOf": "2026-09-01",
-   "pct": 66.9,
+   "value": 3.73,
+   "asOf": "2026-11-01",
+   "pct": 67.1,
    "axisLo": -0.63,
    "axisHi": 11.85,
-   "pos": 0.3486,
+   "pos": 0.3494,
    "clamped": false,
-   "sampleN": 944,
+   "sampleN": 945,
    "sampleFrom": "1948-01-01",
    "marks": []
   },
@@ -130,14 +130,14 @@ const GAUGE = {
    "compare": "자기 과거 기록과 비교합니다. 커질수록 물가를 더 높게 매긴 쪽입니다.",
    "source": "FRED T10YIE",
    "marksAbsentReason": "공표된 2% 물가 목표는 '개인소비지출 물가지수' 기준이고, 이 값은 소비자물가지수에 연동된 채권에서 나옵니다. 기준이 달라 선을 긋지 않았습니다.",
-   "value": 2.13,
-   "asOf": "2026-12-08",
-   "pct": 39.3,
+   "value": 2.11,
+   "asOf": "2026-12-09",
+   "pct": 37.3,
    "axisLo": 1.08,
    "axisHi": 2.66,
-   "pos": 0.6646,
+   "pos": 0.6519,
    "clamped": false,
-   "sampleN": 5987,
+   "sampleN": 5988,
    "sampleFrom": "2003-01-02",
    "marks": []
   }
