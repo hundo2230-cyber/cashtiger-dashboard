@@ -1,28 +1,28 @@
 /* ⛔손으로 고치지 않는다 — `python3 scripts/derive_b9_card.py` 가 만든다.
    원천 = synexus/data/macro.db (FRED 수집본). 숫자를 손으로 적으면 조용히 낡는다. */
 const B9 = {
- "asOf": "2026-10-01",
+ "asOf": "2026-11-01",
  "smoothMonths": 3,
- "infGap": 1.1,
- "unGap": -0.26,
- "infLatest": 1.2,
- "unLatest": -0.29,
+ "infGap": 1.24,
+ "unGap": -0.29,
+ "infLatest": 1.33,
+ "unLatest": -0.39,
  "natural": 4.39,
- "unrate": 4.1,
- "core": 3.2,
+ "unrate": 4.0,
+ "core": 3.33,
  "target": 2.0,
  "band": 0.9,
  "here": "hot_neutral",
- "streak": 38,
- "fixedUnGap": -0.3,
+ "streak": 39,
+ "fixedUnGap": -0.4,
  "fixedHere": "hot_neutral",
  "sampleFrom": "1985-01-01",
- "sampleTo": "2026-10-01",
- "sampleMonths": 501,
+ "sampleTo": "2026-11-01",
+ "sampleMonths": 502,
  "nrouFrom": "1949-01-01",
  "nrouMin": 4.16,
  "nrouMax": 6.24,
- "dupRows": 240,
+ "dupRows": 243,
  "cells": [
   {
    "key": "hot_tight",
@@ -37,17 +37,17 @@ const B9 = {
    "key": "hot_neutral",
    "name": "물가만 높음",
    "blurb": "물가는 목표 위 · 고용은 평범하다",
-   "months": 182,
-   "share": 36.3,
+   "months": 183,
+   "share": 36.5,
    "episodes": 18,
-   "meanRun": 10.1
+   "meanRun": 10.2
   },
   {
    "key": "hot_slack",
    "name": "스태그플레이션",
    "blurb": "물가는 목표 위 · 일자리는 남는다",
    "months": 71,
-   "share": 14.2,
+   "share": 14.1,
    "episodes": 6,
    "meanRun": 11.8
   },
@@ -74,7 +74,7 @@ const B9 = {
    "name": "침체 쪽",
    "blurb": "물가는 목표 아래 · 일자리는 남는다",
    "months": 91,
-   "share": 18.2,
+   "share": 18.1,
    "episodes": 6,
    "meanRun": 15.2
   }
