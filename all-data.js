@@ -2,8 +2,8 @@
 const FRESH = "자동 갱신 · 매일 아침 06:10";
 const TILES = [
  {"id": "FEDFUNDS", "name": "연준이 정하는 금리", "value": "3.88%", "verdict": "평소 범위", "note": "1년 전보다 0.00%p 그대로다", "band": "calm", "asOf": "2026-11-01", "href": "rates.html"},
- {"id": "DGS2", "name": "2년 만기 국채", "value": "4.85%", "verdict": "평소 범위", "note": "1년 전보다 1.39%p 올랐다", "band": "calm", "asOf": "2026-12-28", "href": "rates.html"},
- {"id": "DGS10", "name": "10년 만기 국채", "value": "5.04%", "verdict": "평소 범위", "note": "1년 전보다 0.90%p 올랐다", "band": "calm", "asOf": "2026-12-28", "href": "rates.html"},
+ {"id": "DGS2", "name": "2년 만기 국채", "value": "4.83%", "verdict": "평소 범위", "note": "1년 전보다 1.38%p 올랐다", "band": "calm", "asOf": "2026-12-30", "href": "rates.html"},
+ {"id": "DGS10", "name": "10년 만기 국채", "value": "5.06%", "verdict": "평소 범위", "note": "1년 전보다 0.92%p 올랐다", "band": "calm", "asOf": "2026-12-30", "href": "rates.html"},
  {"id": "B9", "name": "물가와 고용", "value": "3.33% / 4.0%", "verdict": "물가만 높음", "note": "물가는 목표 위 · 고용은 평범하다", "band": "b9-hot_neutral", "asOf": "2026-11-01", "href": "b9.html"},
- {"id": "VIXCLS", "name": "변동성 기대", "value": "15.55", "verdict": "평소보다 조용", "note": "평소의 0.88배", "band": "quiet", "asOf": "2026-12-29", "href": "vix.html"}
+ {"id": "VIXCLS", "name": "변동성 기대", "value": "16.82", "verdict": "평소보다 조용", "note": "평소의 0.96배", "band": "quiet", "asOf": "2026-12-30", "href": "vix.html"}
 ];
